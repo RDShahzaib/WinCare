@@ -18,10 +18,10 @@ A free Windows 10 and 11 care app. It shows what slows your PC down, fixes what 
 
 ## Install
 
-1. Download [**WinCare-Setup.exe**](https://github.com/RDShahzaib/WinCare/raw/main/download/WinCare-Setup.exe).
+1. Download [**WinCare-Setup.exe**](https://github.com/RDShahzaib/WinCare/raw/main/WinCare-Setup.exe).
 2. Open it and choose **Yes**. It needs administrator rights to repair Windows.
 
-To use WinCare without installing, download [WinCare.exe](https://github.com/RDShahzaib/WinCare/raw/main/download/WinCare.exe) instead. To remove an installed WinCare, use **Settings > Apps > Installed apps**. This also removes its background service.
+To use WinCare without installing, download [WinCare.exe](https://github.com/RDShahzaib/WinCare/raw/main/WinCare.exe) instead. To remove an installed WinCare, use **Settings > Apps > Installed apps**. This also removes its background service.
 
 The files are not code-signed, so SmartScreen may warn you. Needs .NET Framework 4.8, which is part of Windows 11 and of Windows 10 version 1903 or newer.
 
